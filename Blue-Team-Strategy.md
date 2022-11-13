@@ -13,7 +13,9 @@
 			- SSH (22)
 			- HTTPS (443)
 				- can be closed in order to prevent SSL related attacks
-	e, Vulnerability scanner
+	e, Vulnerability scanner (https://linuxhint.com/top_vulnerability_scanning_tools/)
+		- [Nikto](https://github.com/sullo/nikto)
+		- nmap
 	f, Rate limiting					
 	
 	
